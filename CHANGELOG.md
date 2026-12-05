@@ -2,6 +2,30 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v2.6.3] - 2026-12-05
+
+### Added
+- publish rolecraft through the Homebrew tap by @sametcelikbicak in [#520](https://github.com/rolecraft-sh/rolecraft/pull/520)
+
+### Changed
+- bump @biomejs/biome in [#530](https://github.com/rolecraft-sh/rolecraft/pull/530)
+- bump ossf/scorecard-action from 2.5.0 to 2.6.0 in [#529](https://github.com/rolecraft-sh/rolecraft/pull/529)
+- bump the codeql-action group with 2 updates in [#528](https://github.com/rolecraft-sh/rolecraft/pull/528)
+- bump @biomejs/biome in [#527](https://github.com/rolecraft-sh/rolecraft/pull/527)
+- bump the codeql-action group with 2 updates in [#526](https://github.com/rolecraft-sh/rolecraft/pull/526)
+- bump @biomejs/biome in [#525](https://github.com/rolecraft-sh/rolecraft/pull/525)
+- bump the codeql-action group with 2 updates in [#524](https://github.com/rolecraft-sh/rolecraft/pull/524)
+- bump the codeql-action group with 2 updates in [#523](https://github.com/rolecraft-sh/rolecraft/pull/523)
+- bump @biomejs/biome in [#522](https://github.com/rolecraft-sh/rolecraft/pull/522)
+- bump the codeql-action group with 2 updates in [#521](https://github.com/rolecraft-sh/rolecraft/pull/521)
+- bump actions/upload-artifact from 7.0.1 to 7.0.2 in [#519](https://github.com/rolecraft-sh/rolecraft/pull/519)
+- bump ossf/scorecard-action from 2.4.4 to 2.5.0 in [#518](https://github.com/rolecraft-sh/rolecraft/pull/518)
+- bump actions/setup-node from 7.0.0 to 7.1.0 in [#517](https://github.com/rolecraft-sh/rolecraft/pull/517)
+- bump the codeql-action group with 2 updates in [#516](https://github.com/rolecraft-sh/rolecraft/pull/516)
+- update changelog and version for v2.6.2 by @sametcelikbicak in [#514](https://github.com/rolecraft-sh/rolecraft/pull/514)
+
+### Documentation
+- overhaul docs site UI, IA and claims by @sametcelikbicak in [#515](https://github.com/rolecraft-sh/rolecraft/pull/515)
 ## [v2.6.2] - 2026-10-14
 
 ### Fixed
