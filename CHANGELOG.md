@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v2.6.4] - 2026-12-25
+
+### Fixed
+- correct actions/setup-node SHA in update-tap job by @sametcelikbicak
+
+### Changed
+- bump @biomejs/biome in [#539](https://github.com/rolecraft-sh/rolecraft/pull/539)
+- bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 in [#538](https://github.com/rolecraft-sh/rolecraft/pull/538)
+- bump the codeql-action group across 1 directory with 2 updates in [#537](https://github.com/rolecraft-sh/rolecraft/pull/537)
+- bump actions/setup-node from 7.1.0 to 7.2.0 in [#534](https://github.com/rolecraft-sh/rolecraft/pull/534)
+- bump @biomejs/biome in [#535](https://github.com/rolecraft-sh/rolecraft/pull/535)
+- bump the codeql-action group with 2 updates in [#533](https://github.com/rolecraft-sh/rolecraft/pull/533)
+- release v2.6.3 by @sametcelikbicak
 ## [v2.6.3] - 2026-12-05
 
 ### Added
