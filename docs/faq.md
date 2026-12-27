@@ -10,7 +10,7 @@ No. No account, no API key, no marketplace. Point rolecraft at any folder or rep
 
 ## Can I use rolecraft with multiple AI agents?
 
-Yes — 90 agents known, 65 of them verified. Use `--cursor`, `--claude`, `--devin` flags or `--all` for every agent. MCP server management is supported for the 9 agents that have an MCP config format.
+Yes — 91 agents known, 66 of them verified. Use `--cursor`, `--claude`, `--devin` flags or `--all` for every agent. MCP server management is supported for the 9 agents that have an MCP config format.
 
 ## Does rolecraft send telemetry?
 
@@ -18,7 +18,7 @@ No. Zero data leaves your machine. The security scan runs locally. No phone home
 
 ## How is this different from `npx skills` (Vercel)?
 
-rolecraft has zero dependencies, MCP server management (9 agents), 90 agents (vs 72), `doctor`, `watch`, `bundle`, `agents-xml`, and shell completions. [Full comparison →](./comparison.md)
+rolecraft has zero dependencies, MCP server management (9 agents), 91 agents (vs 72), `doctor`, `watch`, `bundle`, `agents-xml`, and shell completions. [Full comparison →](./comparison.md)
 
 ## Can I use it in CI/CD?
 

@@ -11,7 +11,7 @@ If you're using [Vercel's `skills` CLI](https://github.com/vercel-labs/skills) a
 | Reason | rolecraft | Vercel skills |
 |---|---|---|
 | Dependencies | **0** (zero-dep) | 1 (`supports-color`) |
-| Agent targets | **90** | 72 |
+| Agent targets | **91** | 72 |
 | Telemetry | **None** | Anonymous telemetry |
 | Offline installs | **Fully supported** | Requires network |
 | Shell completions | bash, zsh, fish | Not available |
@@ -56,7 +56,7 @@ rm ~/.skills-lock.json
 ## What rolecraft does differently
 
 ### More agent targets
-rolecraft supports **90 agents** vs Vercel's 72. This includes newer agents like `augment`, `kilo`, `openhands`, `junie`, `factory`, `command-code`, `oh-my-pi (omp)`, and more.
+rolecraft supports **91 agents** vs Vercel's 72. This includes newer agents like `augment`, `kilo`, `openhands`, `junie`, `factory`, `command-code`, `oh-my-pi (omp)`, and more.
 
 ### Any source, not just GitHub
 Install from local folders, GitLab, Bitbucket, SSH URLs, or even npm packages — not just GitHub repos.

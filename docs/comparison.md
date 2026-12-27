@@ -12,7 +12,7 @@ outline: false
 | | rolecraft | skills (Vercel) | @agentskill.sh/cli |
 |---|---|---|---|
 | **Runtime** | Zero-dep Node ESM | 1 dep (Node) | 2 deps (TypeScript) |
-| **Agent targets** | **90** | 72 | 15+ |
+| **Agent targets** | **91** | 72 | 15+ |
 | **Skill marketplace** | — (no marketplace) | agentskill.sh (100K+) | — |
 | **Publish your own** | ❌ | ❌ | ❌ |
 | **MCP management** | ✅ (9 agents) | ❌ | ❌ |
@@ -55,7 +55,7 @@ outline: false
 | System health check (`doctor`) | ✅ | ❌ | ❌ |
 | Watch mode (auto-sync) | ✅ | ❌ | ❌ |
 | AGENTS.md XML generation | ✅ | ❌ | ❌ |
-| **MCP server management** | ✅ (9 of 90 agents) | ❌ | ❌ |
+| **MCP server management** | ✅ (9 of 91 agents) | ❌ | ❌ |
 | Skill quality test | ✅ | ❌ | ❌ |
 | Skill conflict detection (`doctor --deep`) | ✅ | ❌ | ❌ |
 | **Node.js API** | ✅ | ❌ | ❌ |

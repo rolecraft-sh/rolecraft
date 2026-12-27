@@ -73,7 +73,7 @@ export async function setupCommand(source, options = {}) {
       '   continue, warp, codeium, fabric, goose, tabnine, supermaven, pr-pilot,',
     )
     console.log(
-      '   loom, roo, trae, hermes, kiro, augment, kilo, openhands, junie, factory, command-code, cortex, mistral-vibe, qwen-code, openclaw, codebuddy, mux, pi, autohand-code, rovo-dev, firebender, ibm-bob, aider-desk, code-arts-doer, code-maker, code-studio,',
+      '   loom, roo, trae, hermes, kiro, augment, kilo, openhands, junie, factory, command-code, cortex, mistral-vibe, qwen-code, openclaw, codebuddy, mux, pi, autohand-code, rovo-dev, rovo-cli, firebender, ibm-bob, aider-desk, code-arts-doer, code-maker, code-studio,',
     )
     console.log(
       '   crush, eve, forge, inference-sh, jazz, iflow, kilo-code, kode, lingma, mcp-jam, moxby, ona, qoder, reasonix, terra-mind, tiny-cloud, zencoder,',

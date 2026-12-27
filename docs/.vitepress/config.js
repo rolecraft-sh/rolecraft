@@ -5,7 +5,7 @@ const require = createRequire(import.meta.url)
 const { version } = require('../../package.json')
 
 const SITE = 'https://rolecraft-sh.github.io'
-const DESCRIPTION = 'Install AI agent skills as roles & behaviors — from any source. Zero-dependency CLI for 90 agents.'
+const DESCRIPTION = 'Install AI agent skills as roles & behaviors — from any source. Zero-dependency CLI for 91 agents.'
 
 export default defineConfig({
   title: `RoleCraft v${version}`,
