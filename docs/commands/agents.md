@@ -48,7 +48,7 @@ $ rolecraft agents
 
 🔍 Agent Capability Manifest
 
-Total agents: 90
+Total agents: 91
 
 ## VERIFIED
 
@@ -72,7 +72,7 @@ These agents have built-in MCP configuration support:
 ## Validation
 
 Manifest valid: ✅ Yes
-Agent count: 90
+Agent count: 91
 ```
 
 ```bash
@@ -80,7 +80,7 @@ $ rolecraft agents --json
 
 {
   "version": 1,
-  "agentCount": 90,
+  "agentCount": 91,
   "agents": [
     {
       "flag": "claude",

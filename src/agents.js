@@ -519,6 +519,18 @@ const AGENTS_DATA = [
     lastVerified: '2026-10-10',
   },
   {
+    flag: 'rovo-cli',
+    name: 'rovo-cli',
+    getDir: () => home('.rovo', 'skills'),
+    label: '~/.rovo/skills/',
+    skillInstallScope: 'global ~/.rovo/skills',
+    instructionFormat: 'skill-md',
+    supportLevel: 'verified',
+    docUrl:
+      'https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta',
+    lastVerified: '2026-12-27',
+  },
+  {
     flag: 'firebender',
     name: 'firebender',
     getDir: () => home('.firebender', 'skills'),

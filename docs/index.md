@@ -29,7 +29,7 @@ features:
   - title: Skills and MCP in One Install
     icon: 🔌
     details: "Install a skill and the MCP servers it declares in a single command. No other CLI tool does both."
-  - title: 65 Verified Agent Targets
+  - title: 66 Verified Agent Targets
     icon: 🎯
     details: "Skills go to the correct directory for each agent, from opencode and Claude Code to Cursor and Copilot. Use --dry-run to see the list first."
   - title: Rollback
@@ -68,7 +68,7 @@ Install from a local path, a GitHub shorthand (`owner/repo`), any git URL, or a 
 
 ## Which agent do you use?
 
-90 agents are known, 65 of them verified — opencode, Claude Code, Cursor, Codex, Copilot, Gemini CLI, Windsurf, Aider, Zed, Amp, Grok and more. Skills go to each agent's own directory.
+91 agents are known, 66 of them verified — opencode, Claude Code, Cursor, Codex, Copilot, Gemini CLI, Windsurf, Aider, Zed, Amp, Grok and more. Skills go to each agent's own directory.
 
 MCP servers are configured for the **9 agents that support them** (opencode, Claude Code, Cursor, Windsurf, Devin, Copilot, Continue, oh-my-pi, Muse Code). Full table: [Agent Discovery](agents.md).
 

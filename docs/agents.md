@@ -44,6 +44,7 @@ rolecraft knows where each AI agent looks for skills. When you use a flag like `
 | oh-my-pi | `~/.omp/agent/skills/` | verified | mcpServers |
 | autohand-code | `~/.autohand/skills/` | verified | - |
 | rovo-dev | `~/.rovodev/skills/` | verified | - |
+| rovo-cli | `~/.rovo/skills/` | verified | - |
 | firebender | `~/.firebender/skills/` | verified | - |
 | ibm-bob | `~/.bob/skills/` | verified | - |
 | aider-desk | `~/.aider-desk/skills/` | verified | - |
@@ -99,7 +100,7 @@ rolecraft knows where each AI agent looks for skills. When you use a flag like `
 
 > **MCP support:** 9 agent(s) support MCP server configuration. Format: `mcpServers`, `servers`, `experimental.mcpServers`
 
-> **Agent count:** 90 total — 65 verified, 4 community, 5 legacy, 16 experimental.
+> **Agent count:** 91 total — 66 verified, 4 community, 5 legacy, 16 experimental.
 
 ## Notes
 

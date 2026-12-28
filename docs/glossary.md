@@ -38,7 +38,7 @@ An external tool server an agent can call. rolecraft can write MCP server config
 
 ## Target
 
-The directory a skill is installed into, which is determined by the agent. `rolecraft install x --cursor` targets `~/.cursor/skills/`. "90 agents" counts known agents, "65 verified" counts agents whose paths are actively tested.
+The directory a skill is installed into, which is determined by the agent. `rolecraft install x --cursor` targets `~/.cursor/skills/`. "91 agents" counts known agents, "66 verified" counts agents whose paths are actively tested.
 
 ## Lockfile
 

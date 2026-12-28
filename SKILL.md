@@ -2,12 +2,12 @@
 name: rolecraft
 description: >-
   Install AI agent skills as roles & behaviors from any source — local folder,
-  GitHub, GitLab, SSH git URL. Zero-dependency CLI with 90 agent targets (65 verified).
+  GitHub, GitLab, SSH git URL. Zero-dependency CLI with 91 agent targets (66 verified).
 ---
 
 # rolecraft
 
-Install and manage AI agent skills across 90 agents (65 verified) with a single command. Zero dependencies. No registry required.
+Install and manage AI agent skills across 91 agents (66 verified) with a single command. Zero dependencies. No registry required.
 
 ## When to use
 
@@ -83,9 +83,9 @@ npx rolecraft convert ./my-skill
 | `--symlink` | Symlink instead of copy |
 | `--global` / `--project` | Scope selection |
 
-## Supported agents (90 total · 65 verified)
+## Supported agents (91 total · 66 verified)
 
-`opencode`, `claude-code`, `cursor`, `windsurf`, `devin`, `codex`, `copilot`, `aider`, `cline`, `gemini-cli`, `cody`, `continue`, `warp`, `codeium`, `fabric`, `goose`, `tabnine`, `supermaven`, `pr-pilot`, `loom`, `roo`, `trae`, `hermes`, `kiro`, `augment`, `kilo`, `openhands`, `junie`, `factory`, `command-code`, `cortex`, `mistral-vibe`, `qwen-code`, `openclaw`, `codebuddy`, `mux`, `pi`, `omp (oh-my-pi)`, `autohand-code`, `rovo-dev`, `firebender`, `ibm-bob`, `aider-desk`, and 45 more.
+`opencode`, `claude-code`, `cursor`, `windsurf`, `devin`, `codex`, `copilot`, `aider`, `cline`, `gemini-cli`, `cody`, `continue`, `warp`, `codeium`, `fabric`, `goose`, `tabnine`, `supermaven`, `pr-pilot`, `loom`, `roo`, `trae`, `hermes`, `kiro`, `augment`, `kilo`, `openhands`, `junie`, `factory`, `command-code`, `cortex`, `mistral-vibe`, `qwen-code`, `openclaw`, `codebuddy`, `mux`, `pi`, `omp (oh-my-pi)`, `autohand-code`, `rovo-dev`, `rovo-cli`, `firebender`, `ibm-bob`, `aider-desk`, and 47 more.
 
 ## Examples
 

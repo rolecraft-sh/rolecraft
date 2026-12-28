@@ -172,6 +172,7 @@ Pass any of these to `install`, `setup`, or `profile` to target specific agents:
 | `--pi` | pi | `~/.pi/agent/skills/` |
 | `--autohand-code` | autohand-code | `~/.autohand/skills/` |
 | `--rovo` | rovo-dev | `~/.rovodev/skills/` |
+| `--rovo-cli` | rovo-cli | `~/.rovo/skills/` |
 | `--firebender` | firebender | `~/.firebender/skills/` |
 | `--bob` | ibm-bob | `~/.bob/skills/` |
 | `--aider-desk` | aider-desk | `~/.aider-desk/skills/` |
@@ -220,7 +221,7 @@ Pass any of these to `install`, `setup`, or `profile` to target specific agents:
 | `--tiny-cloud` | tiny-cloud | `~/.tinycloud/skills/` |
 | `--zencoder` | zencoder | `~/.zencoder/skills/` |
 | `--codebuddy` | codebuddy | `~/.codebuddy/skills/` |
-| *(see [full list](agents) for all 90 agents)* | | |
+| *(see [full list](agents) for all 91 agents)* | | |
 
 Combine multiple flags in one command:
 

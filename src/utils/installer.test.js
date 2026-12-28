@@ -459,6 +459,19 @@ describe('installer', () => {
     assert.ok(existsSync(join(skillDir, 'SKILL.md')))
   })
 
+  it('installs standalone Rovo CLI skills without writing to Rovo Dev', async () => {
+    const skill = { ...resolvedSkill, slug: 'test/standalone' }
+    const results = await installerModule.installSkill(skill, ['rovo-cli'])
+    assert.deepEqual(
+      results.map((result) => result.target),
+      ['rovo-cli'],
+    )
+    const path = (dir) =>
+      join(process.env.HOME, dir, 'skills', 'test-standalone', 'SKILL.md')
+    assert.ok(existsSync(path('.rovo')))
+    assert.ok(!existsSync(path('.rovodev')))
+  })
+
   it('installs skill to rovo directory', async () => {
     const results = await installerModule.installSkill(resolvedSkill, ['rovo'])
     assert.equal(results.length, 1)
